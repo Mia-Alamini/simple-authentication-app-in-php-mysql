@@ -68,6 +68,7 @@ $userRow = mysqli_fetch_array($res, MYSQLI_ASSOC);
         <h1>Hello, <?php echo $userRow['username']; ?></h1>
         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque at auctor est, in convallis eros. Nulla
             facilisi. Donec ipsum nulla, hendrerit nec mauris vitae, lobortis egestas tortor. </p>
+        <p>This project is being used for a Docker demonstration.</p>
         <p><a class="btn btn-primary btn-lg" href="#" role="button">Learn more</a></p>
     </div>
 
